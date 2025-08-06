@@ -1,0 +1,80 @@
+# ---------------------------------------
+# FLUTTER / DART PROJECT .GITIGNORE
+# ---------------------------------------
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDEs
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code settings (opcional)
+# Se quiser manter as configs locais apenas para você, descomente:
+#.vscode/
+
+# Flutter / Dart / Pub related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+generated_plugin_registrant.dart
+
+# Output do Dartdoc
+doc/api/
+
+# iOS
+**/ios/Flutter/.last_build_id
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+
+# Android
+android/.gradle/
+android/captures/
+android/gradle-wrapper.properties
+android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+
+# Web
+web/.dart_tool/
+
+# Windows
+windows/Flutter/ephemeral/
+
+# macOS
+macos/Flutter/ephemeral/
+
+# Linux
+linux/Flutter/ephemeral/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Firebase/Secrets
+lib/secrets.dart
+lib/firebase_options.dart
